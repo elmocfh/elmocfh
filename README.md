@@ -6,7 +6,7 @@
 
 **Roteamento IP · BGP · Redes ópticas GPON · DNS para provedores · Automação**
 
-📍 Toledo-PR, Brasil &nbsp;·&nbsp; 🏢 [Next Route](https://nextroute.com.br) &nbsp;·&nbsp; 🔗 [nextroute.com.br](https://nextroute.com.br)
+📍 Marechal Cândido Rondon-PR, Brasil &nbsp;·&nbsp; 🏢 [Next Route](https://nextroute.com.br) &nbsp;·&nbsp; 🔗 [nextroute.com.br](https://nextroute.com.br)
 
 </div>
 
