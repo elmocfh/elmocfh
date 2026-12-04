@@ -46,6 +46,13 @@ confiáveis, documentadas e automatizadas, com foco em estabilidade operacional 
 | 📚 | **HCIP** — Huawei Certified ICT Professional *(em estudo)* | ![Huawei](https://img.shields.io/badge/Huawei-C7000B?style=flat-square&logo=huawei&logoColor=white) |
 | 📚 | **LPI** — Linux Professional Institute *(em estudo)* | ![Linux](https://img.shields.io/badge/LPI-FCC624?style=flat-square&logo=linux&logoColor=black) |
 
+## 🏛️ Formação acadêmica
+
+| Nível | Curso |
+|:---:|---|
+| 🎓 | **Graduação em Gestão Pública** |
+| 🧠 | **Pós-graduação em Engenharia de Software com ênfase em IA Aplicada** |
+
 ## 🛠️ Tecnologias
 
 <div align="center">
