@@ -1,12 +1,12 @@
 <div align="center">
 
-# Elmo Crisóstomo Filho
+# 👨‍💻 Elmo Crisóstomo Filho
 
-### Engenheiro de Redes · Telecom & ISP
+### 🌐 Engenheiro de Redes · Telecom & ISP
 
 **Roteamento IP · BGP · Redes ópticas GPON · DNS para provedores · Automação**
 
-📍 Toledo-PR, Brasil &nbsp;·&nbsp; 🏢 [Next Route](https://nextroute.com.br) &nbsp;·&nbsp; 🌐 [nextroute.com.br](https://nextroute.com.br)
+📍 Toledo-PR, Brasil &nbsp;·&nbsp; 🏢 [Next Route](https://nextroute.com.br) &nbsp;·&nbsp; 🔗 [nextroute.com.br](https://nextroute.com.br)
 
 </div>
 
@@ -20,36 +20,35 @@ confiáveis, documentadas e automatizadas, com foco em estabilidade operacional 
 
 ## 🎯 Áreas de atuação
 
-| Área | Foco |
-|---|---|
-| **Roteamento IP** | BGP, políticas de trânsito e peering, IPv4/IPv6, redundância |
-| **Acesso óptico** | OLTs e ONUs GPON, provisionamento, diagnóstico de sinal e alarmes |
-| **Serviços de rede** | DNS recursivo e autoritativo, reverso, DNSSEC, alta disponibilidade |
-| **Equipamentos de cliente** | CPEs, roteadores e ONTs, análise de firmware e automação de configuração |
-| **Automação** | Scripts e ferramentas em Python e Shell para operação e monitoramento |
+| | Área | Foco |
+|:---:|---|---|
+| 🛣️ | **Roteamento IP** | BGP, políticas de trânsito e peering, IPv4/IPv6, redundância |
+| 📡 | **Acesso óptico** | OLTs e ONUs GPON, provisionamento, diagnóstico de sinal e alarmes |
+| 🧭 | **Serviços de rede** | DNS recursivo e autoritativo, reverso, DNSSEC, alta disponibilidade |
+| 📦 | **Equipamentos de cliente** | CPEs, roteadores e ONTs, análise de firmware e automação de configuração |
+| ⚙️ | **Automação** | Scripts e ferramentas em Python e Shell para operação e monitoramento |
 
 ## 🏭 Fabricantes e equipamentos
 
 | Categoria | Fabricantes |
 |---|---|
-| **Roteadores e redes IP** | Cisco · Huawei · MikroTik |
-| **OLTs (acesso GPON)** | FiberHome · Huawei · Datacom · ZTE |
-| **Switches** | Huawei · Datacom |
+| 🔀 **Roteadores e redes IP** | ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white) ![Huawei](https://img.shields.io/badge/Huawei-C7000B?style=flat-square&logo=huawei&logoColor=white) ![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white) |
+| 📡 **OLTs (acesso GPON)** | ![FiberHome](https://img.shields.io/badge/FiberHome-0066B3?style=flat-square) ![Huawei](https://img.shields.io/badge/Huawei-C7000B?style=flat-square&logo=huawei&logoColor=white) ![Datacom](https://img.shields.io/badge/Datacom-00A1E0?style=flat-square) ![ZTE](https://img.shields.io/badge/ZTE-0052CC?style=flat-square) |
+| 🔌 **Switches** | ![Huawei](https://img.shields.io/badge/Huawei-C7000B?style=flat-square&logo=huawei&logoColor=white) ![Datacom](https://img.shields.io/badge/Datacom-00A1E0?style=flat-square) |
 
 ## 🛠️ Tecnologias
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+<div align="center">
 
-**Protocolos e plataformas:** BGP · OSPF · IPv4/IPv6 · VLAN/QinQ · GPON · PPPoE · DNS (BIND, PowerDNS, dnsdist) · DNSSEC · SNMP · TL1
+![Linux](https://skillicons.dev/icons?i=linux,bash,python,docker,git,grafana&perline=6)
+
+</div>
+
+🧩 **Protocolos e plataformas:** BGP · OSPF · IPv4/IPv6 · VLAN/QinQ · GPON · PPPoE · SNMP · TL1 · DNS (BIND, PowerDNS, dnsdist) · DNSSEC
 
 ## 🚀 Projeto em destaque
 
-**[Projeto-dev-Firmware](https://github.com/elmocfh/Projeto-dev-Firmware)**
+📂 **[Projeto-dev-Firmware](https://github.com/elmocfh/Projeto-dev-Firmware)**
 Guia completo de desenvolvimento de firmware para CPEs de telecom (roteadores, ONTs/ONUs GPON e XGS-PON,
 gateways e CPE LTE/5G), do levantamento de requisitos à homologação e produção.
 
@@ -65,10 +64,10 @@ gateways e CPE LTE/5G), do levantamento de requisitos à homologação e produç
 
 ## 📫 Contato
 
-[![Site](https://img.shields.io/badge/Site-nextroute.com.br-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://nextroute.com.br)
+🌐 [![Site](https://img.shields.io/badge/Site-nextroute.com.br-0A66C2?style=flat-square&logoColor=white)](https://nextroute.com.br)
 
 ---
 
 <div align="center">
-<sub>Feito com foco em redes que funcionam bem e se explicam sozinhas.</sub>
+<sub>🔧 Feito com foco em redes que funcionam bem e se explicam sozinhas.</sub>
 </div>
