@@ -73,9 +73,8 @@ gateways e CPE LTE/5G), do levantamento de requisitos à homologação e produç
 
 <div align="center">
 
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=elmocfh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=elmocfh&layout=compact&theme=tokyonight&hide_border=true)
+[![Seguidores](https://img.shields.io/github/followers/elmocfh?style=for-the-badge&logo=github&label=Seguidores&color=181717&logoColor=white)](https://github.com/elmocfh?tab=followers)
+[![Repositórios](https://img.shields.io/badge/Repositórios-ver%20todos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/elmocfh?tab=repositories)
 
 </div>
 
