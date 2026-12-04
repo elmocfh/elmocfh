@@ -36,6 +36,16 @@ confiáveis, documentadas e automatizadas, com foco em estabilidade operacional 
 | 📡 **OLTs (acesso GPON)** | ![FiberHome](https://img.shields.io/badge/FiberHome-0066B3?style=flat-square) ![Huawei](https://img.shields.io/badge/Huawei-C7000B?style=flat-square&logo=huawei&logoColor=white) ![Datacom](https://img.shields.io/badge/Datacom-00A1E0?style=flat-square) ![ZTE](https://img.shields.io/badge/ZTE-0052CC?style=flat-square) |
 | 🔌 **Switches** | ![Huawei](https://img.shields.io/badge/Huawei-C7000B?style=flat-square&logo=huawei&logoColor=white) ![Datacom](https://img.shields.io/badge/Datacom-00A1E0?style=flat-square) |
 
+## 🎓 Certificações
+
+| Status | Certificação | Emissor |
+|:---:|---|---|
+| ✅ | **MTCNA** — MikroTik Certified Network Associate | ![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white) |
+| ✅ | **MTCRE** — MikroTik Certified Routing Engineer | ![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white) |
+| ✅ | **MTCINE** — MikroTik Certified Inter-Networking Engineer | ![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white) |
+| 📚 | **HCIP** — Huawei Certified ICT Professional *(em estudo)* | ![Huawei](https://img.shields.io/badge/Huawei-C7000B?style=flat-square&logo=huawei&logoColor=white) |
+| 📚 | **LPI** — Linux Professional Institute *(em estudo)* | ![Linux](https://img.shields.io/badge/LPI-FCC624?style=flat-square&logo=linux&logoColor=black) |
+
 ## 🛠️ Tecnologias
 
 <div align="center">
