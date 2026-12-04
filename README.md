@@ -28,6 +28,14 @@ confiáveis, documentadas e automatizadas, com foco em estabilidade operacional 
 | **Equipamentos de cliente** | CPEs, roteadores e ONTs, análise de firmware e automação de configuração |
 | **Automação** | Scripts e ferramentas em Python e Shell para operação e monitoramento |
 
+## 🏭 Fabricantes e equipamentos
+
+| Categoria | Fabricantes |
+|---|---|
+| **Roteadores e redes IP** | Cisco · Huawei · MikroTik |
+| **OLTs (acesso GPON)** | FiberHome · Huawei · Datacom · ZTE |
+| **Switches** | Huawei · Datacom |
+
 ## 🛠️ Tecnologias
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
